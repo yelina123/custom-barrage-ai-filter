@@ -1,5 +1,7 @@
 # 自定义弹幕AI过滤器
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 一个运行在 Chrome / Edge 浏览器（其它浏览器未测试）中的 B 站弹幕过滤扩展，使用 **TypeSafe Jev** 按你自定义的规则分析弹幕，帮助屏蔽不想看到的内容（剧透、骂人、引战等均可）。
 
 > 考虑到速度和成本问题，AI 只分析弹幕文字，不会读取视频内容，所以可能出现误判。
